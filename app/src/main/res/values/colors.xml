@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="game_background">#CC101820</color>
+    <color name="game_accent">#FF4CAF50</color>
+    <color name="game_danger">#FFE53935</color>
+</resources>
