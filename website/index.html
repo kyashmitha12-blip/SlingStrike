@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Meet SlingStrike, an Android augmented-reality target game built with Java, ARCore, and Sceneform.">
+  <title>SlingStrike — Interactive AR Target Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="SlingStrike home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span>SLING<span class="brand-accent">STRIKE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#about">The game</a>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#screenshots">Screenshots</a>
+    </nav>
+    <a class="header-link" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> ANDROID · AUGMENTED REALITY · ARCADE</p>
+        <h1>Your space.<br><span class="title-accent">Your shot.</span></h1>
+        <p class="hero-summary">A slingshot target game that brings the action into your room. Find a surface, line up your shot, and take aim at targets in augmented reality.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a>
+          <button class="button button-secondary apk-button" type="button" disabled>APK coming soon</button>
+        </div>
+        <p class="hero-note"><span class="mono">BUILT FOR ANDROID</span><span class="note-divider"></span> Java + ARCore</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Stylized illustration of a slingshot aimed at a target in an augmented reality scene">
+        <div class="art-grid"></div>
+        <div class="art-label art-label-top"><span class="live-dot"></span> AR FIELD / ACTIVE</div>
+        <div class="art-hud">
+          <span>LEVEL <b>01</b></span><span>SCORE <b>240</b></span><span>AMMO <b>06</b></span>
+        </div>
+        <div class="target target-back"><span></span></div>
+        <div class="target target-front"><span></span></div>
+        <div class="trajectory" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="slingshot" aria-hidden="true"><span class="fork fork-left"></span><span class="fork fork-right"></span><span class="grip"></span><span class="band band-left"></span><span class="band band-right"></span></div>
+        <div class="art-caption"><span class="mono">FIG. 01</span> A new kind of living room high score.</div>
+        <div class="art-crosshair" aria-hidden="true">+</div>
+      </div>
+      <div class="hero-bottom">
+        <span>AN INTERACTIVE AR TARGET GAME</span>
+        <span class="scroll-hint">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+      </div>
+    </section>
+
+    <section class="intro section-shell section-pad" id="about">
+      <div class="section-kicker"><span>01</span> THE PROJECT</div>
+      <div class="intro-grid">
+        <h2>Arcade aim.<br><span class="muted">Real-world space.</span></h2>
+        <div class="intro-copy">
+          <p><strong>SlingStrike — Interactive AR Target Game</strong> is an Android game project that turns a detected horizontal surface into a miniature target range. Place a virtual slingshot, pull back to aim, and release to send a projectile flying through your camera view.</p>
+          <p>Built with Java, ARCore, and Sceneform, the project combines a camera-based AR scene with arcade-style scoring, limited ammunition, a ticking clock, and progressively challenging levels.</p>
+          <div class="fact-row"><span class="mono">PLATFORM</span><span>Android phones that support Google Play Services for AR</span></div>
+          <div class="fact-row"><span class="mono">PROJECT TYPE</span><span>Single-player augmented-reality game</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ar-section section-pad">
+      <div class="section-shell ar-grid">
+        <div class="ar-illustration" aria-hidden="true">
+          <div class="plane plane-back"></div>
+          <div class="plane plane-floor"></div>
+          <div class="ar-ring ring-one"></div>
+          <div class="ar-ring ring-two"></div>
+          <div class="ar-pin"><span></span></div>
+          <span class="ar-coordinate mono">WORLD SPACE<br>Y / 0.00</span>
+          <span class="ar-scan mono">HORIZONTAL PLANE DETECTED <b></b></span>
+        </div>
+        <div class="ar-copy">
+          <div class="section-kicker"><span>02</span> A QUICK AR PRIMER</div>
+          <h2>Digital objects,<br>in your <span class="title-accent">actual space.</span></h2>
+          <p>Augmented reality uses your phone's camera and sensors to understand the physical environment, then layers computer-generated objects into the live camera view. In SlingStrike, ARCore looks for a horizontal surface; tap one to anchor the game world so the slingshot and targets appear in place.</p>
+          <p>Move your phone to scan the room. When a surface is found, place the game and start your round.</p>
+          <div class="ar-callout"><span class="callout-icon">i</span><span>AR gameplay requires a compatible Android device, camera permission, and Google Play Services for AR.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section-shell section-pad" id="features">
+      <div class="section-heading">
+        <div>
+          <div class="section-kicker"><span>03</span> IN THE GAME</div>
+          <h2>Every shot <span class="muted">counts.</span></h2>
+        </div>
+        <p>These gameplay systems are present in the Android source code. The leaderboard saves scores on the device; it is not an online service.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-number">01 / AR</span><h3>Find your arena</h3><p>ARCore searches for a horizontal plane, then lets you place the game world with a tap.</p><span class="feature-tag">AR SURFACE DETECTION</span></article>
+        <article class="feature-card"><span class="feature-number">02 / PLACE</span><h3>Set the slingshot</h3><p>A virtual slingshot is anchored into the scene and faces toward the player.</p><span class="feature-tag">VIRTUAL PLACEMENT</span></article>
+        <article class="feature-card"><span class="feature-number">03 / AIM</span><h3>Pull back. Line it up.</h3><p>Drag the ball to aim. A dotted trajectory previews the shot's arc before release.</p><span class="feature-tag">AIM + TRAJECTORY</span></article>
+        <article class="feature-card"><span class="feature-number">04 / FIRE</span><h3>Let it fly</h3><p>Release to launch a projectile. The game simulates its movement and checks its path for target hits.</p><span class="feature-tag">PROJECTILES + COLLISIONS</span></article>
+        <article class="feature-card"><span class="feature-number">05 / IMPACT</span><h3>Targets take hits</h3><p>Targets have health that takes multiple hits to deplete; cleared targets add to your score.</p><span class="feature-tag">TARGET HEALTH + SCORE</span></article>
+        <article class="feature-card"><span class="feature-number">06 / PROGRESS</span><h3>Three levels to clear</h3><p>Level count, target durability, ammunition, and time limits change as you progress.</p><span class="feature-tag">MULTIPLE LEVELS</span></article>
+        <article class="feature-card"><span class="feature-number">07 / THE CLOCK</span><h3>Make each shot count</h3><p>Keep an eye on your remaining time and ammunition. Run out of time or shots before clearing targets and the round ends.</p><span class="feature-tag">TIMER + AMMUNITION</span></article>
+        <article class="feature-card"><span class="feature-number">08 / RESULTS</span><h3>Victory or game over</h3><p>Finish the final level to win, or see a game-over result when the timer or ammunition runs out.</p><span class="feature-tag">ROUND END SCREENS</span></article>
+        <article class="feature-card"><span class="feature-number">09 / HIGH SCORES</span><h3>Chase your best</h3><p>A local leaderboard keeps up to five high scores using on-device storage.</p><span class="feature-tag">ON-DEVICE LEADERBOARD</span></article>
+      </div>
+    </section>
+
+    <section class="how-section section-pad" id="how-it-works">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker"><span>04</span> HOW TO PLAY</div>
+            <h2>Scan. Place. <span class="title-accent">Strike.</span></h2>
+          </div>
+          <p>One round takes you from an empty room to a high-score attempt in four simple steps.</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="step-index">01</span><div class="step-line"></div><h3>Scan the space</h3><p>Allow camera access and slowly move your phone until ARCore detects a horizontal surface.</p></article>
+          <article class="step"><span class="step-index">02</span><div class="step-line"></div><h3>Place &amp; start</h3><p>Tap the detected plane to anchor the scene, then start the game.</p></article>
+          <article class="step"><span class="step-index">03</span><div class="step-line"></div><h3>Pull &amp; release</h3><p>Drag the ball back to aim. Use the trajectory dots, then release to shoot a target.</p></article>
+          <article class="step"><span class="step-index">04</span><div class="step-line"></div><h3>Clear the levels</h3><p>Manage your time and ammo, build your score, and take on all three levels.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack section-shell section-pad">
+      <div class="stack-top">
+        <div>
+          <div class="section-kicker"><span>05</span> UNDER THE HOOD</div>
+          <h2>Small stack.<br><span class="muted">Big playground.</span></h2>
+        </div>
+        <p>An Android-native project using familiar tools to bring camera-based interaction and a lightweight 3D game world together.</p>
+      </div>
+      <div class="stack-list">
+        <div><span class="stack-index">01</span><span class="stack-name">Java</span><span class="stack-detail">Game logic &amp; Android app</span><span class="stack-arrow">↗</span></div>
+        <div><span class="stack-index">02</span><span class="stack-name">ARCore</span><span class="stack-detail">Plane detection &amp; AR session</span><span class="stack-arrow">↗</span></div>
+        <div><span class="stack-index">03</span><span class="stack-name">Sceneform</span><span class="stack-detail">3D scene, nodes &amp; rendering</span><span class="stack-arrow">↗</span></div>
+        <div><span class="stack-index">04</span><span class="stack-name">XML</span><span class="stack-detail">Android layouts &amp; resources</span><span class="stack-arrow">↗</span></div>
+        <div><span class="stack-index">05</span><span class="stack-name">Gradle</span><span class="stack-detail">Build configuration &amp; dependencies</span><span class="stack-arrow">↗</span></div>
+      </div>
+      <p class="stack-note mono">ANDROID STUDIO PROJECT · MINIMUM ANDROID SDK 24 · TARGET SDK 34</p>
+    </section>
+
+    <section class="screenshots section-pad" id="screenshots">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker"><span>06</span> IN-GAME GALLERY</div>
+            <h2>A look at <span class="muted">the action.</span></h2>
+          </div>
+          <p>Gameplay screenshots are not included yet. These clearly marked spaces are ready for real captures from the app.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card gallery-large">
+            <div class="gallery-placeholder">
+              <span class="placeholder-frame"><span class="placeholder-plus">+</span><span class="mono">ADD GAMEPLAY SCREENSHOT</span><span class="placeholder-size">Recommended: 9:16 portrait</span></span>
+            </div>
+            <figcaption><span>01</span> AR surface placement <span class="caption-note">SCREENSHOT PLACEHOLDER</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-placeholder gallery-short">
+              <span class="placeholder-frame"><span class="placeholder-plus">+</span><span class="mono">ADD GAMEPLAY SCREENSHOT</span><span class="placeholder-size">Aim + trajectory</span></span>
+            </div>
+            <figcaption><span>02</span> Lining up a shot <span class="caption-note">SCREENSHOT PLACEHOLDER</span></figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <div class="gallery-placeholder gallery-short">
+              <span class="placeholder-frame"><span class="placeholder-plus">+</span><span class="mono">ADD GAMEPLAY SCREENSHOT</span><span class="placeholder-size">Score + targets</span></span>
+            </div>
+            <figcaption><span>03</span> In the middle of a round <span class="caption-note">SCREENSHOT PLACEHOLDER</span></figcaption>
+          </figure>
+        </div>
+        <p class="gallery-tip"><span class="mono">ADDING YOUR SHOTS</span> Put your images in <code>website/assets/</code>, then replace each placeholder panel in <code>index.html</code> with an <code>&lt;img&gt;</code> element.</p>
+      </div>
+    </section>
+
+    <section class="closing section-shell">
+      <div class="closing-orbit orbit-a"></div><div class="closing-orbit orbit-b"></div>
+      <div class="section-kicker"><span>READY WHEN YOU ARE</span></div>
+      <h2>The next high score<br>is <span class="title-accent">yours to make.</span></h2>
+      <p>Explore the Android project on GitHub. An APK download link will be added when a release is available.</p>
+      <div class="hero-actions closing-actions">
+        <a class="button button-primary" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">Open the GitHub repo <span aria-hidden="true">↗</span></a>
+        <button class="button button-secondary apk-button" type="button" disabled>APK coming soon</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span><span>SLING<span class="brand-accent">STRIKE</span></span></a>
+    <span class="footer-copy">An Android AR game project · Java · ARCore · Sceneform</span>
+    <a class="footer-github" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">SOURCE ON GITHUB ↗</a>
+  </footer>
+</body>
+</html>
