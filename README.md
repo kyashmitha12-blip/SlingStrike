@@ -1,6 +1,6 @@
 # SlingStrike – Interactive AR Target Game
 
-**Live Demo:** [Open SlingStrike Website](https://slingstrike.onrender.com/)
+**Live Demo:** [Open SlingStrike Website](https://kyashmitha12-blip.github.io/SlingStrike/)
 
 **GitHub Repository:** [https://github.com/kyashmitha12-blip/SlingStrike](https://github.com/kyashmitha12-blip/SlingStrike)
 
@@ -56,16 +56,14 @@ Replace the placeholders with real captures when available; no gameplay images a
 
 ## Live website and deployment
 
-**Live Demo:** [https://slingstrike.onrender.com/](https://slingstrike.onrender.com/)
+**Live Demo:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/)
 
-The website is a separate static site in [`website/`](website/). Render hosts it as a Static Site; the Android application is not deployed as a website.
+The website is a separate static site in [`website/`](website/). GitHub Pages hosts it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
 
-Render settings (also defined in [`render.yaml`](render.yaml)):
+GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). To enable it in the repository:
 
-- **Repository:** `kyashmitha12-blip/SlingStrike`
-- **Branch:** `main`
-- **Root Directory:** `website`
-- **Build Command:** `echo "Static site ready"`
-- **Publish Directory:** `.`
+1. Open **Settings → Pages** in the GitHub repository.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. Check the **Actions** tab for the `Deploy website to GitHub Pages` workflow. Once it succeeds, the Live Demo link above opens the published site.
 
 For website-specific instructions, APK-link setup, and screenshot replacement guidance, see [`website/README.md`](website/README.md).

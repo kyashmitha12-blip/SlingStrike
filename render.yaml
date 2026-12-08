@@ -1,7 +1,0 @@
-services:
-  - type: web
-    name: slingstrike-showcase
-    runtime: static
-    rootDir: website
-    buildCommand: echo "Static site ready"
-    staticPublishPath: .

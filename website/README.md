@@ -20,18 +20,13 @@ Both APK buttons will then point to the download. Until then they remain marked 
 
 Create `website/assets/`, add actual gameplay captures there, then replace the three marked placeholder panels in `index.html` with image elements. Suggested portrait capture ratio: 9:16.
 
-## Deploy to Render
+## Deploy with GitHub Pages
 
-The repository-root `render.yaml` is a Render Blueprint configuration for this static site. To deploy:
+The repository-root [`.github/workflows/deploy-pages.yml`](../.github/workflows/deploy-pages.yml) publishes this folder to GitHub Pages whenever website files change on `main`.
 
 1. Push the repository to GitHub.
-2. In Render, choose **New +** → **Blueprint** and connect `kyashmitha12-blip/SlingStrike`.
-3. Review the `slingstrike-showcase` static site and select **Apply**.
-4. Render reads `render.yaml`; the required settings are:
-   - **Service type:** Static Site
-   - **Root Directory:** `website`
-   - **Build Command:** `echo "Static site: no build step"`
-   - **Publish Directory:** `.`
-5. After the deploy completes, open the `onrender.com` URL shown in the service dashboard.
+2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+3. Open the **Actions** tab and wait for `Deploy website to GitHub Pages` to finish successfully.
+4. Visit <https://kyashmitha12-blip.github.io/SlingStrike/>.
 
-For manual setup instead, choose **New +** → **Static Site**, connect the same repository, and enter those same root, build, and publish settings. No environment variables or Android/Gradle build settings are needed.
+No build tool, package installation, environment variables, or Android/Gradle build is needed for the static website.
