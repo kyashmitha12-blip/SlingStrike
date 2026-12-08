@@ -1,6 +1,6 @@
 # SlingStrike – Interactive AR Target Game
 
-**GitHub Pages URL (available after the first successful deployment):** [Open SlingStrike Website](https://kyashmitha12-blip.github.io/SlingStrike/)
+**Live Demo:** [Open SlingStrike Website](https://kyashmitha12-blip.github.io/SlingStrike/)
 
 **GitHub Repository:** [https://github.com/kyashmitha12-blip/SlingStrike](https://github.com/kyashmitha12-blip/SlingStrike)
 
@@ -56,7 +56,7 @@ Replace the placeholders with real captures when available; no gameplay images a
 
 ## Live website and deployment
 
-**GitHub Pages URL:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/) (available after the first successful deployment)
+**Live Demo:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/)
 
 The website is a separate static site in [`website/`](website/). GitHub Pages will host it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
 
