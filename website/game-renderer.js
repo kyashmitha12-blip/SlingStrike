@@ -475,10 +475,10 @@
   }
 
   function setGameState(x, y, z, visible, aiming, destroyedMask, score, status,
-    ammo, won, gameOver, targetPositions) {
+    ammo, won, gameOver, targetPos0, targetPos1, targetPos2) {
     gameState = {
       x, y, z, visible, aiming, destroyedMask, score, status, ammo, won, gameOver,
-      targets: targetPositions
+      targets: [targetPos0, targetPos1, targetPos2]
     };
   }
 
