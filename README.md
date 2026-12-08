@@ -58,7 +58,9 @@ Replace the placeholders with real captures when available; no gameplay images a
 
 **Live Demo:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/)
 
-The website is a separate static site in [`website/`](website/). GitHub Pages will host it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
+The website is a separate static site in [`website/`](website/). GitHub Pages will host it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website, browser game module, or Pages workflow triggers a deployment.
+
+The website includes two browser game modes backed by a separate Java/TeaVM game engine: a mouse/touch 3D game and a genuine WebXR `immersive-ar` mode for compatible browsers and devices. The AR mode uses WebXR camera passthrough, hit testing, and surface placement; it does not simulate AR with a camera preview. Unsupported browsers can still play 3D. Camera access is requested only after selecting **Start AR**. Build and test the browser game locally with `.\gradlew.bat -p web-game build` before serving the `website/` directory. The Pages workflow builds the TeaVM bundle before publishing. The Android AR application and Android Gradle dependencies remain unchanged.
 
 GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). One-time setup by a repository administrator:
 

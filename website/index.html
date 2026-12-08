@@ -20,6 +20,7 @@
     </a>
     <nav class="main-nav" aria-label="Main navigation">
       <a href="#about">The game</a>
+      <a href="#prototype">Play</a>
       <a href="#features">Features</a>
       <a href="#how-it-works">How it works</a>
       <a href="#screenshots">Screenshots</a>
@@ -34,6 +35,7 @@
         <h1>Your space.<br><span class="title-accent">Your shot.</span></h1>
         <p class="hero-summary">A slingshot target game that brings the action into your room. Find a surface, line up your shot, and take aim at targets in augmented reality.</p>
         <div class="hero-actions">
+          <a class="button button-primary" href="#prototype">Play the browser prototype <span aria-hidden="true">↓</span></a>
           <a class="button button-primary" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">Explore the source <span aria-hidden="true">↗</span></a>
           <button class="button button-secondary apk-button" type="button" disabled>APK coming soon</button>
         </div>
@@ -55,6 +57,66 @@
       <div class="hero-bottom">
         <span>AN INTERACTIVE AR TARGET GAME</span>
         <span class="scroll-hint">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+      </div>
+    </section>
+
+    <section class="prototype-section section-pad" id="prototype">
+      <div class="section-shell">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker"><span>LIVE</span> JAVA BROWSER PROTOTYPE</div>
+            <h2>Take a <span class="title-accent">test shot.</span></h2>
+          </div>
+          <p>Choose the original 3D browser game or, on a compatible device, a separate camera-passthrough WebXR AR mode. Both modes use the same Java/TeaVM gameplay engine; browser rendering and XR tracking are separate.</p>
+        </div>
+        <div class="prototype-panel">
+          <div class="game-mode-menu" id="mode-menu">
+            <article class="mode-card">
+              <span class="section-kicker"><span>MODE 01</span> DESKTOP + MOBILE</span>
+              <h3>3D Game</h3>
+              <p>Play the standalone 3D slingshot game with mouse or touchscreen controls.</p>
+              <button class="button button-primary" id="mode-3d" type="button">Play 3D Game</button>
+            </article>
+            <article class="mode-card mode-card-ar">
+              <span class="section-kicker"><span>MODE 02</span> CAMERA-BASED AR</span>
+              <h3>AR Game</h3>
+              <p>Use WebXR hit testing to place the game on a real horizontal surface.</p>
+              <p id="ar-support" class="ar-support" role="status" aria-live="polite">Checking WebXR AR support…</p>
+              <button class="button button-secondary" id="mode-ar" type="button">Start AR</button>
+            </article>
+          </div>
+          <p id="browser-status" class="browser-status" role="status" aria-live="polite"></p>
+          <div class="game-stage" id="game-stage" hidden>
+            <div class="prototype-toolbar">
+              <div class="prototype-score"><span class="mono">SCORE</span><strong id="game-score">0</strong></div>
+              <div class="prototype-score"><span class="mono">AMMO</span><strong id="game-ammo">6</strong></div>
+              <div class="prototype-score"><span class="mono">ROUND</span><strong id="game-round">IN PLAY</strong></div>
+              <div class="stage-controls">
+                <button class="button button-secondary prototype-restart" id="restart-game" type="button">Restart</button>
+                <button class="button button-secondary prototype-restart" id="back-to-menu" type="button">Back to menu</button>
+              </div>
+            </div>
+            <div class="game-canvas-wrap">
+              <canvas id="game-canvas" aria-label="SlingStrike 3D game. Drag from the slingshot to aim and release to shoot."></canvas>
+              <div id="ar-overlay" class="ar-overlay" hidden>
+                <div class="ar-gesture-layer" aria-hidden="true"></div>
+                <div class="ar-overlay-hud">
+                  <p id="ar-status" class="ar-overlay-status" role="status" aria-live="polite">Move your phone slowly to scan for a surface.</p>
+                  <p class="ar-overlay-score">SCORE <strong id="ar-score">0</strong><span>SHOTS <strong id="ar-ammo">6</strong></span></p>
+                  <div class="ar-overlay-controls">
+                    <button class="button button-secondary" id="ar-restart" type="button">Restart round</button>
+                    <button class="button button-secondary" id="reset-ar-placement" type="button">Reset placement</button>
+                    <button class="button button-secondary" id="exit-ar" type="button">Exit AR</button>
+                    <button class="button button-secondary" id="ar-back-to-menu" type="button">Back to menu</button>
+                  </div>
+                  <p id="ar-game-status" class="ar-game-status" role="status" aria-live="polite"></p>
+                </div>
+              </div>
+            </div>
+            <p class="prototype-status" id="game-status" role="status" aria-live="polite">Loading Java game prototype…</p>
+            <p class="prototype-instructions" id="game-instructions"></p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -199,5 +261,9 @@
     <span class="footer-copy">An Android AR game project · Java · ARCore · Sceneform</span>
     <a class="footer-github" href="https://github.com/kyashmitha12-blip/SlingStrike" target="_blank" rel="noreferrer">SOURCE ON GITHUB ↗</a>
   </footer>
+  <script src="game-renderer.js"></script>
+  <script src="xr-mode.js"></script>
+  <script src="generated/js/slingstrike.js"></script>
+  <script src="game-bootstrap.js"></script>
 </body>
 </html>
