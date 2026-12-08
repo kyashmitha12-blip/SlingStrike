@@ -60,10 +60,10 @@ Replace the placeholders with real captures when available; no gameplay images a
 
 The website is a separate static site in [`website/`](website/). GitHub Pages hosts it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
 
-GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). To enable it in the repository:
+GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). The workflow enables Pages and publishes the contents of `website/`:
 
-1. Open **Settings → Pages** in the GitHub repository.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. Check the **Actions** tab for the `Deploy website to GitHub Pages` workflow. Once it succeeds, the Live Demo link above opens the published site.
+1. Push changes to `main` (or manually run the workflow from the **Actions** tab).
+2. Check the **Actions** tab for `Deploy website to GitHub Pages` and wait for it to succeed.
+3. Open the Live Demo link above.
 
 For website-specific instructions, APK-link setup, and screenshot replacement guidance, see [`website/README.md`](website/README.md).
