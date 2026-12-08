@@ -25,8 +25,9 @@ Create `website/assets/`, add actual gameplay captures there, then replace the t
 The repository-root [`.github/workflows/deploy-pages.yml`](../.github/workflows/deploy-pages.yml) publishes this folder to GitHub Pages whenever website files change on `main`.
 
 1. Push the repository to GitHub.
-2. The workflow enables Pages and deploys the site automatically.
-3. Open the **Actions** tab and wait for `Deploy website to GitHub Pages` to finish successfully.
-4. Visit <https://kyashmitha12-blip.github.io/SlingStrike/>.
+2. In repository **Settings → Pages**, choose **GitHub Actions** as the deployment source.
+3. Open **Actions → Deploy website to GitHub Pages → Run workflow**, select `main`, and start it.
+4. Wait for the workflow to succeed, then visit <https://kyashmitha12-blip.github.io/SlingStrike/>.
+5. After the first successful deployment, future pushes to `main` that change website files deploy automatically.
 
 No build tool, package installation, environment variables, or Android/Gradle build is needed for the static website.

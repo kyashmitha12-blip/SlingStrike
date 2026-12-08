@@ -1,6 +1,6 @@
 # SlingStrike – Interactive AR Target Game
 
-**Live Demo:** [Open SlingStrike Website](https://kyashmitha12-blip.github.io/SlingStrike/)
+**GitHub Pages URL (available after the first successful deployment):** [Open SlingStrike Website](https://kyashmitha12-blip.github.io/SlingStrike/)
 
 **GitHub Repository:** [https://github.com/kyashmitha12-blip/SlingStrike](https://github.com/kyashmitha12-blip/SlingStrike)
 
@@ -56,14 +56,14 @@ Replace the placeholders with real captures when available; no gameplay images a
 
 ## Live website and deployment
 
-**Live Demo:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/)
+**GitHub Pages URL:** [https://kyashmitha12-blip.github.io/SlingStrike/](https://kyashmitha12-blip.github.io/SlingStrike/) (available after the first successful deployment)
 
-The website is a separate static site in [`website/`](website/). GitHub Pages hosts it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
+The website is a separate static site in [`website/`](website/). GitHub Pages will host it directly from this repository; the Android application is not deployed as a website. Every push to `main` that changes the website or its Pages workflow triggers a deployment.
 
-GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). The workflow enables Pages and publishes the contents of `website/`:
+GitHub Pages deployment is defined in [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). One-time setup by a repository administrator:
 
-1. Push changes to `main` (or manually run the workflow from the **Actions** tab).
-2. Check the **Actions** tab for `Deploy website to GitHub Pages` and wait for it to succeed.
-3. Open the Live Demo link above.
+1. Open **Settings → Pages** and choose **GitHub Actions** as the source.
+2. Open **Actions → Deploy website to GitHub Pages → Run workflow** and run it on `main`.
+3. Wait for the workflow to succeed, then open the GitHub Pages URL above.
 
 For website-specific instructions, APK-link setup, and screenshot replacement guidance, see [`website/README.md`](website/README.md).
